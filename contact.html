@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Flourish Landscaping</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="brand" href="index.html">🌿 Flourish Landscaping</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="deals.html">Deals & Discounts</a>
+    <a href="gallery.html">Take a Look!</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+<div class="nav-spacer"></div>
+
+<header class="hero">
+  <h1>Get a <span class="accent">Quick Quote</span></h1>
+  <p>Send us a few details — and a couple of photos if you can — and we'll get back to you within 1 business day with a quote.</p>
+</header>
+
+<section>
+  <form onsubmit="handleContactSubmit(event)">
+    <label for="name">Your Name</label>
+    <input id="name" name="name" type="text" required placeholder="Jane Smith">
+
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required placeholder="jane@example.com">
+
+    <label for="phone">Phone (optional)</label>
+    <input id="phone" name="phone" type="tel" placeholder="(815) 555-0199">
+
+    <label for="address">Property Address</label>
+    <input id="address" name="address" type="text" required placeholder="Street, City, IL">
+
+    <label for="service">Service Interest</label>
+    <select id="service" name="service">
+      <option>Lawn Care</option>
+      <option>Hedge Trimming / Pruning</option>
+      <option>Planting & Installation</option>
+      <option>Soil Drainage Engineering</option>
+      <option>Amino Acid / Premium Care</option>
+      <option>Subscription Plan</option>
+      <option>Something Else</option>
+    </select>
+
+    <label for="message">Tell Us About Your Yard</label>
+    <textarea id="message" name="message" placeholder="What would you like done? Anything we should know about access, pets, or timing?"></textarea>
+
+    <label for="photos">Attach Photos (for a faster, more accurate quote)</label>
+    <input id="photos" name="photos" type="file" accept="image/*" multiple onchange="handlePhotoChange(event)">
+    <div id="photo-preview" style="display:flex; flex-wrap:wrap; margin-top: 8px;"></div>
+
+    <button class="btn" type="submit">Send My Request</button>
+    <div id="form-status" class="form-note"></div>
+    <div class="form-note">We respond to every inquiry within 1 business day. Guaranteed.</div>
+  </form>
+</section>
+
+<section style="text-align:center;">
+  <h2>Prefer to Talk?</h2>
+  <p style="color: var(--muted);">📞 <strong>(815) 566-5024</strong> &nbsp;·&nbsp; ✉ <strong>hjacobr09@gmail.com</strong></p>
+  <p style="color: var(--muted);">Serving Northern Illinois — Boone, Winnebago, Rockford, Belvidere, and surrounding areas.</p>
+</section>
+
+<footer class="footer">
+  <div><strong>Flourish Landscaping</strong> — Northern Illinois</div>
+  <div><a href="services.html">Services</a> · <a href="deals.html">Rewards</a> · <a href="about.html">About</a></div>
+  <div class="small">© 2026 Flourish Landscaping.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
